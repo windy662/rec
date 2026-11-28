@@ -195,6 +195,7 @@ docker compose config --quiet
 - `infra/mysql/schema.sql`：初始数据库结构。
 - `scripts/init_mysql.py`、`scripts/dev.sh`：初始化与启动。
 - `Flink SQL.md`：原有学习笔记，保留未改。
+- [项目说明与文件解析](docs/项目说明与文件解析.md)：逐文件解释每个文件的作用，以及链路、数据模型、算法、已知问题的整体说明。
 
 参考：[Flink JDBC SQL Connector](https://nightlies.apache.org/flink/flink-docs-release-1.20/docs/connectors/table/jdbc/)、[Flink Python 依赖管理](https://nightlies.apache.org/flink/flink-docs-release-1.20/docs/dev/python/dependency_management/)。
 
